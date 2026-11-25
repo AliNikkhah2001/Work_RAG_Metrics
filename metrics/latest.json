@@ -1,13 +1,13 @@
 {
   "schema_version": "metrics-point/v1",
-  "ts": "2026-11-25T10:56:42Z",
-  "run_id": "20261125T105642Z-ai-gpu1",
+  "ts": "2026-11-25T15:14:38Z",
+  "run_id": "20261125T151438Z-ai-gpu1",
   "machine": "ai-gpu1",
-  "status": "HEALTHY",
+  "status": "DEGRADED",
   "core_up": 4,
   "core_total": 4,
   "services": {
-    "manager": "up",
+    "manager": "down",
     "kb": "up",
     "guardrails": "up",
     "orchestrator": "up",
@@ -16,7 +16,7 @@
     "webui": "up",
     "jenkins": "up",
     "service:8088": "up",
-    "service-8010": "up",
+    "service-8010": "down",
     "service-8001": "up",
     "service-8002": "up",
     "service-8003": "up",
@@ -26,7 +26,7 @@
     "service:13100": "up"
   },
   "http": {
-    "manager": "200",
+    "manager": "000",
     "kb": "200",
     "guardrails": "200",
     "orchestrator": "200",
@@ -35,7 +35,7 @@
     "webui": "200",
     "jenkins": "200",
     "service:8088": "200",
-    "service-8010": "200",
+    "service-8010": "000",
     "service-8001": "200",
     "service-8002": "200",
     "service-8003": "200",
@@ -46,8 +46,8 @@
   },
   "qa": null,
   "kb_match": "match",
-  "latency_e2e_p50_ms": 12530.4,
+  "latency_e2e_p50_ms": 0.2,
   "jenkins_healthy": false,
   "gpu_util_pct": 0.0,
-  "mem_used_mb": 104448.0
+  "mem_used_mb": 13312.0
 }
