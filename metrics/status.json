@@ -1,9 +1,9 @@
 {
   "schema_version": "metrics-status/v1",
-  "updated_at": "2026-11-26T04:36:59Z",
+  "updated_at": "2026-11-26T04:39:22Z",
   "status": "DEGRADED",
   "machine": "ai-gpu1",
-  "run_id": "20261126T042344Z-ai-gpu1",
+  "run_id": "20261126T042612Z-ai-gpu1",
   "core_up": 4,
   "core_total": 4,
   "ok": false
