@@ -1,7 +1,7 @@
 {
   "schema_version": "metrics-point/v1",
-  "ts": "2026-11-28T08:12:48Z",
-  "run_id": "20261128T081248Z-ai-gpu1",
+  "ts": "2026-11-28T08:24:41Z",
+  "run_id": "20261128T082441Z-ai-gpu1",
   "machine": "ai-gpu1",
   "status": "DEGRADED",
   "core_up": 4,
