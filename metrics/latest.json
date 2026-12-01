@@ -1,14 +1,14 @@
 {
   "schema_version": "metrics-point/v1",
-  "ts": "2026-12-01T02:25:06Z",
-  "run_id": "20261201T022506Z-ai-gpu1",
+  "ts": "2026-12-01T03:25:11Z",
+  "run_id": "20261201T032511Z-ai-gpu1",
   "machine": "ai-gpu1",
   "status": "DEGRADED",
   "core_up": 4,
   "core_total": 4,
   "services": {
-    "manager": "down",
     "kb": "up",
+    "manager": "down",
     "guardrails": "up",
     "orchestrator": "up",
     "trace-collector": "down",
@@ -26,8 +26,8 @@
     "service:13100": "up"
   },
   "http": {
-    "manager": "000",
     "kb": "200",
+    "manager": "000",
     "guardrails": "200",
     "orchestrator": "200",
     "trace-collector": "000",
@@ -46,8 +46,8 @@
   },
   "qa": null,
   "kb_match": "mismatch",
-  "latency_e2e_p50_ms": 408.9,
+  "latency_e2e_p50_ms": 211.5,
   "jenkins_healthy": false,
   "gpu_util_pct": 0.0,
-  "mem_used_mb": 28672.0
+  "mem_used_mb": 29696.0
 }
